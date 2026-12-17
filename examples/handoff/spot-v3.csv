@@ -1,0 +1,2 @@
+filename,width,height,min_duration,max_duration,max_size_mb,fps,audio,caption_required,video_codec
+spot-v3.mp4,1080,1920,,,,30,true,true,

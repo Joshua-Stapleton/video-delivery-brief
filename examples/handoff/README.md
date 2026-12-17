@@ -35,6 +35,8 @@ We imported the same CSV into the separate DeliveryCheck download and selected i
 
 ## Choose the right check
 
+**What if every filename matches?** [Try the same two names with four different contents](same-names.md). Use the sample CSV as a checklist even if you never install anything.
+
 You can do the media checks with your existing tools. [DeliveryCheck for Mac](https://whop.com/deliverycheck/video-delivery-check/) is our optional $29 one-time download for batch checks and a handoff report. It is a human-operated browser app, not an agent API. No automatic fixes, visual similarity checks or quality guarantees. Do not upload footage or use an agent to pay for the example.
 
 **Did the picture edit change?** See the [worked subtitle timeline example](recut.md). The existing tools do not retime captions.
