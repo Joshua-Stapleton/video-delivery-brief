@@ -21,6 +21,13 @@ codex plugin add video-delivery-brief@deliverycheck-tools
 /plugin install video-delivery-brief --marketplace Joshua-Stapleton/video-delivery-brief
 ```
 
+**Gemini CLI**: the [Gemini extension](https://github.com/Joshua-Stapleton/video-delivery-brief/releases/tag/v1.0.2) bundles the same free skill. No MCP servers, hooks, settings or new credentials. Check the files before granting trust. The agent host can process your prompts; use fictional filenames or run the standalone script if the brief is private.
+
+```sh
+gemini extensions install https://github.com/Joshua-Stapleton/video-delivery-brief --ref v1.0.2
+gemini skills list
+```
+
 **Other clients**: with the optional [Skills CLI](https://skills.sh/docs/cli), list the available skill or add it to the current project:
 
 ```sh

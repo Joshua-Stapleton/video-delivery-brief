@@ -1,0 +1,5 @@
+{
+  "name": "video-delivery-brief",
+  "version": "1.0.2",
+  "description": "Compare a video delivery checklist to exported filenames. Find missing videos, draft exports and missing SRT or VTT files. Generate an expected-deliverables CSV locally with Python."
+}
