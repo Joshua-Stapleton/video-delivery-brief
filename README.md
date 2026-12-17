@@ -39,7 +39,7 @@ Or copy the [video-delivery-brief folder](skills/video-delivery-brief) into your
 
 Example prompt: "We promised launch.mp4, cutdown.mp4 and square.mp4. Launch and cutdown need subtitles. I have launch.mp4, launch.srt, cutdown.mp4 and draft.mp4. Make a CSV and tell me what's missing. Don't open the videos."
 
-**Prefer a short review in chat?** The [text-only handoff review](editions/video-handoff) compares up to 20 agreed names with a pasted inventory and drafts a correction note. Use redacted names. It does not run the Python checker or handle media.
+**Prefer a short review in chat?** [Video Handoff Review in the Claude Directory](https://claude.ai/plugins/id/1368eb43-c841-4fbe-a3aa-2e4d49fec192%40anthropic-plugin-directory) compares up to 20 agreed names with a pasted inventory and drafts a correction note. Use redacted names. This [text-only edition](editions/video-handoff) does not run the Python checker or handle media.
 
 ## Which check do I need?
 
@@ -85,7 +85,7 @@ Source terms: the [free skill](skills/video-delivery-brief/LICENSE.txt) is avail
 
 ## Related workflow
 
-[Check subtitles after a late edit](examples/handoff/recut.md): a worked example of when two correctly named SRT files still need different fixes. This is a guide, not a retiming feature.
+[Check subtitles after a late edit](examples/handoff/recut.md): compare a two-cut EDL, two SRT tracks, partial drafts and a CSV of every revision decision. These are sample files, not a retiming feature.
 
 ## Verify locally
 

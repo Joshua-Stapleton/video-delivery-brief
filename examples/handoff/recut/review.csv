@@ -1,0 +1,6 @@
+track,original_row,old_start_ms,old_end_ms,status,draft_row,new_start_ms,new_end_ms
+track-01,2,11000,12000,outside retained material,,,
+track-01,1,8000,10000,unchanged,1,8000,10000
+track-01,3,14000,17000,moved,2,11000,14000
+track-02,1,9000,11000,crosses cut,,,
+track-02,2,13000,16000,moved,1,10000,13000

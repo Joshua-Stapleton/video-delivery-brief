@@ -1,0 +1,46 @@
+{
+  "status": "Partial draft only. Watch all cuts. Check uncovered material, sync and language.",
+  "fps": 25,
+  "source_zero": "10:00:00:00",
+  "record_zero": "01:00:00:00",
+  "edit_sha256": "581555824f614f27e6c0b97f7e62262c686c0440639ee36aac49d71e86258bad",
+  "kept_ms_old_in_old_out_new_in": [
+    [
+      0,
+      10000,
+      0
+    ],
+    [
+      13000,
+      20000,
+      10000
+    ]
+  ],
+  "uncovered_record_ms": [],
+  "tracks": [
+    {
+      "track": "track-01",
+      "source": "track-a.srt",
+      "source_sha256": "bae1b61e8cf93e90c62270525763bfeee0655863b7aa8069a880f85cd818c648",
+      "partial_sha256": "136640872daa95116ab28773f02e1f806963eff931b07df80e631406db06f5b1",
+      "total": 3,
+      "draft": 2,
+      "moved": 1,
+      "held": {
+        "outside retained material": 1
+      }
+    },
+    {
+      "track": "track-02",
+      "source": "track-b.srt",
+      "source_sha256": "1351b58168cdb90df6cd7672026557777351337200b1c23a704aa10132b8ce83",
+      "partial_sha256": "674af210bae4452522ae1296e9c5efadabddf8f6de25f647d6a1796b56ab5581",
+      "total": 2,
+      "draft": 1,
+      "moved": 1,
+      "held": {
+        "crosses cut": 1
+      }
+    }
+  ]
+}

@@ -16,6 +16,16 @@ A film loses three seconds between 00:10 and 00:13. The rest plays at the same s
 
 The third line of one language does not necessarily correspond to the third line of another. Review by source interval within each track, not by row number. Do not apply a global offset across a mid-film edit.
 
+## Check the actual files
+
+These are fictional inputs and partial drafts from a research prototype, not a download or feature for sale. The edit list assumes one flattened master at 25 fps. Source timecode starts at 10:00:00:00 and the record timeline at 01:00:00:00. Each SRT starts from its own zero.
+
+1. Compare the [two cuts in the CMX 3600 EDL](recut/recut.edl) to [track A](recut/track-a.srt) and [track B](recut/track-b.srt).
+2. Check the [review CSV](recut/review.csv) for all five original rows. A removed line and a line crossing a cut require different decisions. Neither silently goes into the draft.
+3. Compare [draft A](recut/track-01.partial.srt) and [draft B](recut/track-02.partial.srt) to the originals. The [manifest](recut/manifest.json) records the time map, counts and SHA-256 hashes.
+
+Would you have this EDL after a revision, or only two movie files? [Tell us what you could export and what the last revision cost in time](https://github.com/Joshua-Stapleton/video-delivery-brief/issues/new?template=recut.md). No actual files or identifying details, please.
+
 ## Before sending a revised cut
 
 - Confirm each approved track was made against the same previous master. Confirm the old and new timelines use the same clock. Do not reuse this example for speed changes, alternate takes, dissolves or ambiguous edit lists.
