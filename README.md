@@ -4,7 +4,22 @@ Turn a client's video cut list into an expected-deliverables CSV. Compare it to 
 
 ## Use with an agent
 
-Inspect the [Python script](skills/video-delivery-brief/scripts/brief.py) first. With the optional [Skills CLI](https://skills.sh/docs/cli), list the available skill or add it to the current project:
+For an offline copy, use the author's [versioned ZIP](https://github.com/Joshua-Stapleton/video-delivery-brief/releases/tag/v1.0.1) and check its SHA-256 on the release page. Inspect the [Python script](skills/video-delivery-brief/scripts/brief.py) and [skill instructions](skills/video-delivery-brief/SKILL.md) before running. The original does not request ratings or telemetry. Third-party repackaging can change instructions or omit files.
+
+Pick one installation method. **Codex CLI**, using the plugin catalog in this repository:
+
+```sh
+codex plugin marketplace add Joshua-Stapleton/video-delivery-brief --ref v1.0.1
+codex plugin add video-delivery-brief@deliverycheck-tools
+```
+
+**Claude Code**, using the same GitHub repository:
+
+```text
+/plugin install video-delivery-brief --marketplace Joshua-Stapleton/video-delivery-brief
+```
+
+**Other clients**: with the optional [Skills CLI](https://skills.sh/docs/cli), list the available skill or add it to the current project:
 
 ```sh
 npx skills add Joshua-Stapleton/video-delivery-brief --list

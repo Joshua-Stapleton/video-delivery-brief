@@ -1,0 +1,16 @@
+{
+  "name": "deliverycheck-tools",
+  "metadata": {
+    "description": "Offline tools for reviewing video deliverables against an agreed brief."
+  },
+  "owner": {
+    "name": "Joshua-Stapleton"
+  },
+  "plugins": [
+    {
+      "name": "video-delivery-brief",
+      "source": "./",
+      "description": "Build a video delivery checklist from a cut list. Find missing video exports, unexpected drafts and missing SRT or VTT subtitle files by name, offline."
+    }
+  ]
+}

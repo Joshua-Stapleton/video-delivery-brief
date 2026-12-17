@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-delivery-brief",
+  "version": "1.0.1",
+  "description": "Build a video delivery checklist from a cut list. Find missing video exports, unexpected drafts and missing SRT or VTT subtitle files by name, offline.",
+  "author": {
+    "name": "Joshua-Stapleton"
+  },
+  "homepage": "https://github.com/Joshua-Stapleton/video-delivery-brief"
+}
