@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Video delivery brief",
+  "description": "Build a CSV from promised video paths. Optional inventory compares names only. The CLI additionally checks path safety, numeric precision, duration order, case-insensitive duplicates, caption ambiguity and total import limits.",
+  "type": "object",
+  "required": [
+    "deliverables"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "defaults": {
+      "type": "object",
+      "properties": {
+        "width": {
+          "$ref": "#/$defs/width"
+        },
+        "height": {
+          "$ref": "#/$defs/height"
+        },
+        "min_duration": {
+          "$ref": "#/$defs/min_duration"
+        },
+        "max_duration": {
+          "$ref": "#/$defs/max_duration"
+        },
+        "max_size_mb": {
+          "$ref": "#/$defs/max_size_mb"
+        },
+        "fps": {
+          "$ref": "#/$defs/fps"
+        },
+        "video_codec": {
+          "$ref": "#/$defs/video_codec"
+        },
+        "audio": {
+          "$ref": "#/$defs/audio"
+        },
+        "caption_required": {
+          "$ref": "#/$defs/caption_required"
+        }
+      },
+      "additionalProperties": false
+    },
+    "deliverables": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 250,
+      "items": {
+        "type": "object",
+        "required": [
+          "filename"
+        ],
+        "properties": {
+          "filename": {
+            "type": "string",
+            "description": "Relative video path, not a subtitle or absolute path.",
+            "minLength": 1,
+            "pattern": "\\.[mM][pP]4$|\\.[mM][oO][vV]$|\\.[mM]4[vV]$|\\.[wW][eE][bB][mM]$|\\.[mM][kK][vV]$|\\.[aA][vV][iI]$|\\.[mM][pP][eE]?[gG]$"
+          },
+          "width": {
+            "$ref": "#/$defs/width"
+          },
+          "height": {
+            "$ref": "#/$defs/height"
+          },
+          "min_duration": {
+            "$ref": "#/$defs/min_duration"
+          },
+          "max_duration": {
+            "$ref": "#/$defs/max_duration"
+          },
+          "max_size_mb": {
+            "$ref": "#/$defs/max_size_mb"
+          },
+          "fps": {
+            "$ref": "#/$defs/fps"
+          },
+          "video_codec": {
+            "$ref": "#/$defs/video_codec"
+          },
+          "audio": {
+            "$ref": "#/$defs/audio"
+          },
+          "caption_required": {
+            "$ref": "#/$defs/caption_required"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "inventory": {
+      "type": "array",
+      "description": "Actual relative paths including sidecar files. Omit if unknown.",
+      "maxItems": 250,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "$defs": {
+    "width": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "height": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "min_duration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "max_duration": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "max_size_mb": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "fps": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "video_codec": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9 ._-]{0,39}$"
+    },
+    "audio": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "true = require track, false = forbid track"
+    },
+    "caption_required": {
+      "type": [
+        "boolean",
+        "null"
+      ],
+      "description": "true = require an SRT/VTT sidecar"
+    }
+  }
+}

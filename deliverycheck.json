@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://whop.com/deliverycheck/video-delivery-check/#software",
+  "name": "DeliveryCheck: Batch Video QC for Editors on Mac",
+  "url": "https://whop.com/deliverycheck/video-delivery-check/",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "macOS",
+  "softwareRequirements": "Desktop Google Chrome. Download and unzip, then open DeliveryCheck.html locally.",
+  "description": "Offline batch video quality control against a CSV brief. Human-operated download, not a hosted API. Does not check visual similarity or certify delivery.",
+  "featureList": [
+    "Missing video exports and byte-identical files",
+    "Dimensions, duration, frame rate, video codec and audio-track presence",
+    "SRT and VTT subtitle timing and reading speed",
+    "HTML handoff report and CSV inventory"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "url": "https://whop.com/deliverycheck/video-delivery-check/",
+    "price": "29.00",
+    "priceCurrency": "USD",
+    "description": "One-time download. The video-delivery-brief script is separate and free."
+  }
+}

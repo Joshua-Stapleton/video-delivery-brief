@@ -1,0 +1,9 @@
+{
+  "defaults": {"width": 1080, "height": 1920, "fps": 30, "video_codec": "h264", "audio": true},
+  "deliverables": [
+    {"filename": "launch.mp4", "caption_required": true},
+    {"filename": "cutdown.mp4", "caption_required": true},
+    {"filename": "square.mp4", "height": 1080, "audio": null}
+  ],
+  "inventory": ["launch.mp4", "launch.srt", "cutdown.mp4", "draft.mp4"]
+}

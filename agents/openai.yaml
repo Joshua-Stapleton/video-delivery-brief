@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Delivery Brief"
+  short_description: "List video exports and check missing cuts or captions"
+  default_prompt: "Use $video-delivery-brief to make an expected-deliverables CSV from my agreed cut list and compare any supplied export filenames."
