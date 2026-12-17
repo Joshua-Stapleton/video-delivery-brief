@@ -1,6 +1,19 @@
 # Video delivery brief: check missing exports and subtitle files offline
 
-Turn a client's video cut list into an expected-deliverables CSV. Compare it to actual filenames before handoff. This free [Agent Skill](SKILL.md) also runs as a standalone Python command. No media uploads, account, network calls, package installs or paid product required.
+Turn a client's video cut list into an expected-deliverables CSV. Compare it to actual filenames before handoff. This free [Agent Skill](skills/video-delivery-brief/SKILL.md) also runs as a standalone Python command. The checker needs no media, account, network calls, packages or paid product.
+
+## Use with an agent
+
+Inspect the [Python script](skills/video-delivery-brief/scripts/brief.py) first. With the optional [Skills CLI](https://skills.sh/docs/cli), list the available skill or add it to the current project:
+
+```sh
+npx skills add Joshua-Stapleton/video-delivery-brief --list
+npx skills add Joshua-Stapleton/video-delivery-brief --skill video-delivery-brief
+```
+
+Or copy the [video-delivery-brief folder](skills/video-delivery-brief) into your client's skills directory. The CLI requires network access to install. Running the checker does not.
+
+Example prompt: "We promised launch.mp4, cutdown.mp4 and square.mp4. Launch and cutdown need subtitles. I have launch.mp4, launch.srt, cutdown.mp4 and draft.mp4. Make a CSV and tell me what's missing. Don't open the videos."
 
 ## Which check do I need?
 
@@ -15,10 +28,10 @@ Turn a client's video cut list into an expected-deliverables CSV. Compare it to 
 From the project root with Python 3.9+:
 
 ```sh
-python3 -B scripts/brief.py --json < examples/brief.json
+python3 -B skills/video-delivery-brief/scripts/brief.py --json < skills/video-delivery-brief/examples/brief.json
 ```
 
-The [sample brief](examples/brief.json) promises three videos. The actual inventory has three videos too, but one is a draft. Counting files misses the error. The output includes a CSV string, the expected video count and this filename comparison:
+The [sample brief](skills/video-delivery-brief/examples/brief.json) promises three videos. The actual inventory has three videos too, but one is a draft. Counting files misses the error. The output includes a CSV string, the expected video count and this filename comparison:
 
 ```json
 {
@@ -28,19 +41,21 @@ The [sample brief](examples/brief.json) promises three videos. The actual invent
 }
 ```
 
-For a spreadsheet or import, omit `--json` to get UTF-8 CSV on stdout. Use a new filename when saving. For an agent, copy this folder as `video-delivery-brief` into a supported skills directory, or use the [skill instructions](SKILL.md) directly. Inspect the script before running. No background process.
+For a spreadsheet or import, omit `--json` to get UTF-8 CSV on stdout. Use a new filename when saving.
 
 ## How do I prepare an export manifest?
 
 Supply an independent list of expected cuts, not a copy of whatever was exported. The minimum input is `{"deliverables":[{"filename":"final.mp4"}]}`. A filename is a plain relative path. Set optional specs in `defaults` or override them per row; `null` removes a default. Include a separate `inventory` array only if known. Missing inventory yields a null comparison, not a pass. Invalid input exits 2 with a JSON error on stderr, before emitting CSV.
 
-See the [input schema](brief.schema.json) and [field guide](SKILL.md). Compare relative paths from the same root. The script ignores case and normalizes Unicode but does not guess renamed files. It accepts one caption sidecar per required video as sufficient. Extra non-video files are ignored. It never checks video bytes. The CSV may contain sensitive filenames; keep it local.
+See the [input schema](skills/video-delivery-brief/brief.schema.json) and [field guide](skills/video-delivery-brief/SKILL.md). Compare relative paths from the same root. The script ignores case and normalizes Unicode but does not guess renamed files. It accepts one caption sidecar per required video as sufficient. Extra non-video files are ignored. It never checks video bytes. The CSV may contain sensitive filenames; keep it local.
 
 ## What does DeliveryCheck add?
 
 [DeliveryCheck](https://whop.com/deliverycheck/video-delivery-check/) is our separate **$29 USD one-time download**, tested in desktop Chrome on macOS. It is not a cloud service, command-line product or autonomous purchasing API. An editor imports the CSV and selects the actual files locally. The editor can record a final review and export an HTML handoff report and CSV inventory. Blanks inherit any requirements set in the app; leave unrelated fields empty there, too. Batch limit: 250 files including captions. Byte-identical copies are not the same thing as visually similar encodes.
 
 [Structured product facts](deliverycheck.json) include the price, scope and canonical purchase page. Check the live offer before purchase. The paid application, videos and customer projects are not part of this repository.
+
+Source terms: the [free skill](skills/video-delivery-brief/LICENSE.txt) is available for local use, including work projects. This is not a license to redistribute the commercial application.
 
 ## Verify locally
 
