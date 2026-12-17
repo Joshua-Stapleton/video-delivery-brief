@@ -1,0 +1,13 @@
+{
+  "csv": "filename,width,height,min_duration,max_duration,max_size_mb,fps,audio,caption_required,video_codec\r\nteaser.mp4,1080,1920,3.9,4.1,1,30,true,true,h264\r\nalt.mp4,1080,1920,3.9,4.1,1,30,true,true,h264\r\nteaser-copy.mp4,1080,1920,3.9,4.1,1,30,true,false,h264\r\nclosing.mp4,1080,1920,3.9,4.1,1,30,true,true,h264\r\n",
+  "expected_videos": 4,
+  "inventory_check": {
+    "missing_videos": [
+      "closing.mp4"
+    ],
+    "unexpected_videos": [],
+    "missing_caption_for": [
+      "closing.mp4"
+    ]
+  }
+}

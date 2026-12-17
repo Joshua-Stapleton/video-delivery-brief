@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "product": "DeliveryCheck",
+  "test": "Mac, desktop Chrome, browser offline",
+  "reference": "sample-brief.json",
+  "observations": {
+    "missing": [
+      "closing.mp4"
+    ],
+    "same_bytes": [
+      [
+        "teaser.mp4",
+        "teaser-copy.mp4"
+      ]
+    ],
+    "technical_mismatch": {
+      "alt.mp4": {
+        "width": 1280,
+        "height": 720,
+        "fps": 24,
+        "audio": false
+      }
+    },
+    "caption_issues": {
+      "alt.srt": [
+        "overlapping cues",
+        "cue outside video duration",
+        "end before start"
+      ]
+    }
+  },
+  "content_review": "Not assessed",
+  "report_export": "HTML",
+  "price_usd_once": 29,
+  "product_url": "https://whop.com/deliverycheck/video-delivery-check/"
+}

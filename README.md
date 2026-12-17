@@ -2,6 +2,8 @@
 
 Turn a client's video cut list into an expected-deliverables CSV. Compare it to actual filenames before handoff. This free [Agent Skill](skills/video-delivery-brief/SKILL.md) also runs as a standalone Python command. The checker needs no media, account, network calls, packages or paid product.
 
+**[See a real test with synthetic files](examples/handoff/README.md)**: one missing export, two differently named copies, and a correctly named cut with the wrong size, frame rate, audio and caption timing. Compare the free result and the extra checks before choosing a tool.
+
 ## Use with an agent
 
 For an offline copy, use the author's [versioned ZIP](https://github.com/Joshua-Stapleton/video-delivery-brief/releases/tag/v1.0.1) and check its SHA-256 on the release page. Inspect the [Python script](skills/video-delivery-brief/scripts/brief.py) and [skill instructions](skills/video-delivery-brief/SKILL.md) before running. The original does not request ratings or telemetry. Third-party repackaging can change instructions or omit files.

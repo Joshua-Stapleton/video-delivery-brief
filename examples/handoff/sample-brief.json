@@ -1,0 +1,35 @@
+{
+  "defaults": {
+    "width": 1080,
+    "height": 1920,
+    "min_duration": 3.9,
+    "max_duration": 4.1,
+    "max_size_mb": 1,
+    "fps": 30,
+    "audio": true,
+    "video_codec": "h264",
+    "caption_required": true
+  },
+  "deliverables": [
+    {
+      "filename": "teaser.mp4"
+    },
+    {
+      "filename": "alt.mp4"
+    },
+    {
+      "filename": "teaser-copy.mp4",
+      "caption_required": false
+    },
+    {
+      "filename": "closing.mp4"
+    }
+  ],
+  "inventory": [
+    "teaser.mp4",
+    "teaser-copy.mp4",
+    "alt.mp4",
+    "teaser.srt",
+    "alt.srt"
+  ]
+}
