@@ -37,6 +37,8 @@ We imported the same CSV into the separate DeliveryCheck download and selected i
 
 You can do the media checks with your existing tools. [DeliveryCheck for Mac](https://whop.com/deliverycheck/video-delivery-check/) is our optional $29 one-time download for batch checks and a handoff report. It is a human-operated browser app, not an agent API. No automatic fixes, visual similarity checks or quality guarantees. Do not upload footage or use an agent to pay for the example.
 
+**Did the picture edit change?** See the [worked subtitle timeline example](recut.md). The existing tools do not retime captions.
+
 ## Did we miss a delivery failure?
 
 [Describe a synthetic example](https://github.com/Joshua-Stapleton/video-delivery-brief/issues/new?template=handoff.md). Which file passed your last check, what should have stopped it, and how did you find out? No client data or media.

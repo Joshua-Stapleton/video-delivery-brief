@@ -76,6 +76,10 @@ See the [input schema](skills/video-delivery-brief/brief.schema.json) and [field
 
 Source terms: the [free skill](skills/video-delivery-brief/LICENSE.txt) is available for local use, including work projects. This is not a license to redistribute the commercial application.
 
+## Related workflow
+
+[Check subtitles after a late edit](examples/handoff/recut.md): a worked example of when two correctly named SRT files still need different fixes. This is a guide, not a retiming feature.
+
 ## Verify locally
 
 ```sh
