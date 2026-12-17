@@ -30,6 +30,8 @@ Or copy the [video-delivery-brief folder](skills/video-delivery-brief) into your
 
 Example prompt: "We promised launch.mp4, cutdown.mp4 and square.mp4. Launch and cutdown need subtitles. I have launch.mp4, launch.srt, cutdown.mp4 and draft.mp4. Make a CSV and tell me what's missing. Don't open the videos."
 
+**Prefer a short review in chat?** The [text-only handoff review](editions/video-handoff) compares up to 20 agreed names with a pasted inventory and drafts a correction note. Use redacted names. It does not run the Python checker or handle media.
+
 ## Which check do I need?
 
 | Task | Use |

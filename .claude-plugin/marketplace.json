@@ -11,6 +11,11 @@
       "name": "video-delivery-brief",
       "source": "./",
       "description": "Build a video delivery checklist from a cut list. Find missing video exports, unexpected drafts and missing SRT or VTT subtitle files by name, offline."
+    },
+    {
+      "name": "video-handoff-review",
+      "source": "./editions/video-handoff",
+      "description": "Review short video delivery lists for stale versions and draft a correction note from pasted filenames. Text only."
     }
   ]
 }

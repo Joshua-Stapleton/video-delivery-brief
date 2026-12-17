@@ -1,0 +1,8 @@
+{
+  "name": "video-handoff-review",
+  "version": "1.0.0",
+  "description": "Check a short video delivery list for stale versions, missing cuts and caption sidecars. Draft a correction list from filenames without opening footage.",
+  "author": {
+    "name": "Joshua-Stapleton"
+  }
+}
