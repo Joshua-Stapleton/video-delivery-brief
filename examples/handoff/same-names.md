@@ -21,7 +21,7 @@ The video flags were width, height, frame rate and missing audio. For captions, 
 
 1. Keep the expected filenames and specifications separate from the inventory. Replace the fictional path in the CSV with the agreed path locally. Use only requirements the editor confirmed. Blank cells are not verified values.
 2. For one file, compare the dimensions, frame rate and audio in your editor. Open the subtitles, watch the transitions, listen and check the final cue. No purchase is needed.
-3. For a batch, the separate [DeliveryCheck desktop download](https://whop.com/deliverycheck/video-delivery-check/) from this publisher accepts the same CSV. Import it, select the files locally and export a handoff report. Blank fields inherit any active defaults. It is a $29 one-time purchase for desktop Chrome on Mac, not a cloud service or automatic approval.
+3. For a batch, the separate [DeliveryCheck desktop download](https://whop.com/deliverycheck/video-delivery-check/?utm_source=github&utm_medium=referral&utm_campaign=video_qc_dec26&utm_content=same_names) from this publisher accepts the same CSV. Import it, select the files locally and export a handoff report. Blank fields inherit any active defaults. It is a $29 one-time purchase for desktop Chrome on Mac, not a cloud service or automatic approval.
 
 To reproduce the table with the bundled demo, use copies of the `teaser` and `alt` MP4 and SRT files. In each run name the selected pair `spot-v3.mp4` and `spot-v3.srt`. The landscape clip and the timing defects both come from `alt`. Keep the originals intact.
 
