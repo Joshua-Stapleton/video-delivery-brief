@@ -1,12 +1,12 @@
 {
   "name": "video-handoff-review",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://github.com/Joshua-Stapleton/video-delivery-brief/tree/main/editions/video-handoff",
   "repository": "https://github.com/Joshua-Stapleton/video-delivery-brief",
   "documentationUrl": "https://github.com/Joshua-Stapleton/video-delivery-brief/blob/main/editions/video-handoff/README.md",
   "supportUrl": "https://github.com/Joshua-Stapleton/video-delivery-brief/issues",
   "privacyPolicyUrl": "https://github.com/Joshua-Stapleton/video-delivery-brief/blob/main/editions/video-handoff/PRIVACY.md",
-  "description": "Check a short video delivery list for stale versions, missing cuts and caption sidecars. Draft a correction list from filenames without opening footage.",
+  "description": "Check video exports and captions by filename. Try: \"Use Video Handoff Review. Expected: ad.mp4, ad.srt. Received: ad.mp4.\"",
   "author": {
     "name": "Joshua-Stapleton"
   }

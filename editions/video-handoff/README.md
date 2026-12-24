@@ -4,7 +4,21 @@
 
 ## Run a first check
 
-With [Video Handoff Review](https://claude.ai/plugins/id/1368eb43-c841-4fbe-a3aa-2e4d49fec192%40anthropic-plugin-directory) enabled, paste this in Claude. In Claude Code, start with `/video-handoff-review:review-video-handoff` followed by the same text.
+With [Video Handoff Review](https://claude.ai/plugins/id/1368eb43-c841-4fbe-a3aa-2e4d49fec192%40anthropic-plugin-directory) enabled, paste this in Claude:
+
+```text
+Use Video Handoff Review. Expected: ad.mp4, ad.srt. Received: ad.mp4.
+```
+
+The video name matches, but the subtitle file is missing. Only two lists are needed. To invoke the skill directly in Claude Code:
+
+```text
+/video-handoff-review:review-video-handoff Expected: ad.mp4, ad.srt. Received: ad.mp4.
+```
+
+## Check a revision
+
+For a revision, you can also identify the previous version:
 
 ```text
 Use Video Handoff Review. Check these filenames and draft a correction note.

@@ -15,7 +15,7 @@
     {
       "name": "video-handoff-review",
       "source": "./editions/video-handoff",
-      "description": "Review short video delivery lists for stale versions and draft a correction note from pasted filenames. Text only."
+      "description": "Check video exports and captions by filename. Try: \"Use Video Handoff Review. Expected: ad.mp4, ad.srt. Received: ad.mp4.\""
     }
   ]
 }
