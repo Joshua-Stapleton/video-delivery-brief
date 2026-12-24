@@ -41,6 +41,8 @@ Example prompt: "We promised launch.mp4, cutdown.mp4 and square.mp4. Launch and 
 
 **Prefer a short review in chat?** [Video Handoff Review in the Claude Directory](https://claude.ai/plugins/id/1368eb43-c841-4fbe-a3aa-2e4d49fec192%40anthropic-plugin-directory) compares up to 20 agreed names with a pasted inventory and drafts a correction note. Use redacted names. This [text-only edition](editions/video-handoff) does not run the Python checker or handle media.
 
+With the plugin enabled in Claude Code, try `/video-handoff-review:review-video-handoff Expected: ad.mp4, ad.srt. Received: ad.mp4.` The missing file is ad.srt. In chat, [use the two-list examples](editions/video-handoff/README.md). If the names match, [compare four deliveries with identical filenames](examples/handoff/same-names.md) before approving the files.
+
 ## Which check do I need?
 
 | Task | Use |
