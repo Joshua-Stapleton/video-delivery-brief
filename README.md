@@ -4,6 +4,14 @@ Turn a client's video cut list into an expected-deliverables CSV. Compare it to 
 
 **[See a real test with synthetic files](examples/handoff/README.md)**: one missing export, two differently named copies, and a correctly named cut with the wrong size, frame rate, audio and caption timing. Compare the free result and the extra checks before choosing a tool.
 
+## Check video delivery or subtitle timing in ChatGPT
+
+[Connect Video Handoff Review in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b24eaad93288191a12bf378c8cf8e28) to compare two export lists or remap subtitle times after a recut. This is a separate, remote tool. Use fictional filenames and timing numbers only, not client data, footage or dialogue.
+
+> Use Video Handoff Review. I need a.mov, a.en.srt and a.fr.srt. I have a.mov and a.en.srt. The target is 8000 ms, but I haven't measured the export. What's missing and what's unverified?
+
+The French subtitle file is missing. Duration is unverified, not a match. [Try a wrong-size export or a subtitle recut](examples/handoff/chatgpt.md) with expected answers. For a fully offline check, use the Python example below.
+
 ## Use with an agent
 
 For an offline copy, use the author's [versioned ZIP](https://github.com/Joshua-Stapleton/video-delivery-brief/releases/tag/v1.0.1) and check its SHA-256 on the release page. Inspect the [Python script](skills/video-delivery-brief/scripts/brief.py) and [skill instructions](skills/video-delivery-brief/SKILL.md) before running. The original does not request ratings or telemetry. Third-party repackaging can change instructions or omit files.
@@ -48,8 +56,9 @@ With the plugin enabled in Claude Code, try `/video-handoff-review:review-video-
 | Task | Use |
 | --- | --- |
 | Make a delivery checklist, find a missing cut, unexpected draft or missing SRT/VTT sidecar | This free script, using names only |
+| Compare supplied measurements or remap subtitle cues after a cut | [Video Handoff Review for ChatGPT](examples/handoff/chatgpt.md), using redacted inputs only |
 | Check the actual exported dimensions, duration, frame rate, codec, audio-track presence, identical file contents or subtitle timing | [DeliveryCheck: Batch Video QC for Editors on Mac](https://whop.com/deliverycheck/video-delivery-check/) or your existing media QC workflow |
-| Verify the correct creative version, spelling, sound, visual quality or client approval | Watch and listen to the cut. Neither tool does this for you. |
+| Verify the correct creative version, spelling, sound, visual quality or client approval | Watch and listen to the cut. None of these checks replaces playback. |
 
 ## Quick test
 

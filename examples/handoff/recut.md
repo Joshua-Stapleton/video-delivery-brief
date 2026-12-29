@@ -2,6 +2,8 @@
 
 An SRT can have valid timestamps and still belong to an older version of a film. A subtitle ending before the video ends is not evidence of sync. Neither the filename checker nor the current DeliveryCheck download retimes subtitles.
 
+[Try a two-second deletion in ChatGPT](chatgpt.md#subtitle-timing-after-a-recut) using only numeric intervals. The separate Video Handoff Review plugin returns draft times and flags cues needing review. It does not rewrite your SRT.
+
 ## A worked example with two language tracks
 
 A film loses three seconds between 00:10 and 00:13. The rest plays at the same speed. The original twelve-second mark is gone. The original fourteen-second mark now occurs at eleven seconds.
