@@ -2,7 +2,9 @@
 
 Turn a client's video cut list into an expected-deliverables CSV. Compare it to actual filenames before handoff. This free [Agent Skill](skills/video-delivery-brief/SKILL.md) also runs as a standalone Python command. The checker needs no media, account, network calls, packages or paid product.
 
-**[See a real test with synthetic files](examples/handoff/README.md)**: one missing export, two differently named copies, and a correctly named cut with the wrong size, frame rate, audio and caption timing. Compare the free result and the extra checks before choosing a tool.
+**[Free video deliverables template](examples/video-deliverables-template/)** · [CSV for 24 exports](examples/video-deliverables-template/expected-deliverables.csv) · [Sample report (PDF)](examples/video-deliverables-template/sample-report.pdf)
+
+Four cuts, three shapes, two languages. All 48 files were present by count, but one video and its captions were the old version. [See what the names missed](examples/video-deliverables-template/#what-slipped-through) or [start with four exports](examples/handoff/README.md). Both tests use synthetic files.
 
 ## Check video delivery or subtitle timing in ChatGPT
 
@@ -11,6 +13,10 @@ Turn a client's video cut list into an expected-deliverables CSV. Compare it to 
 > Use Video Handoff Review. I need a.mov, a.en.srt and a.fr.srt. I have a.mov and a.en.srt. The target is 8000 ms, but I haven't measured the export. What's missing and what's unverified?
 
 The French subtitle file is missing. Duration is unverified, not a match. [Try a wrong-size export or a subtitle recut](examples/handoff/chatgpt.md) with expected answers. For a fully offline check, use the Python example below.
+
+## Connect a remote MCP client
+
+[Set up Video Handoff Review in Claude Code or Codex](examples/handoff/mcp.md) to check export names and measurements or remap subtitles. Includes a first call and removal instructions. This remote server is separate from the offline skill below.
 
 ## Use with an agent
 

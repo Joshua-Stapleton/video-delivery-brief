@@ -1,0 +1,179 @@
+{
+  "defaults": {
+    "caption_required": true,
+    "fps": 25,
+    "video_codec": "h264"
+  },
+  "deliverables": [
+    {
+      "filename": "wide-en-A-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-en-B-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-en-C-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-en-D-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-fr-A-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-fr-B-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-fr-C-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "wide-fr-D-v3.mp4",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "filename": "square-en-A-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-en-B-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-en-C-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-en-D-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-fr-A-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-fr-B-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-fr-C-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "square-fr-D-v3.mp4",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "filename": "vertical-en-A-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-en-B-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-en-C-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-en-D-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-fr-A-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-fr-B-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-fr-C-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "filename": "vertical-fr-D-v3.mp4",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "inventory": [
+    "wide-en-A-v3.mp4",
+    "wide-en-A-v3.srt",
+    "wide-en-B-v2.mp4",
+    "wide-en-B-v2.srt",
+    "wide-en-C-v3.mp4",
+    "wide-en-C-v3.srt",
+    "wide-en-D-v3.mp4",
+    "wide-en-D-v3.srt",
+    "wide-fr-A-v3.mp4",
+    "wide-fr-A-v3.srt",
+    "wide-fr-B-v3.mp4",
+    "wide-fr-B-v3.srt",
+    "wide-fr-C-v3.mp4",
+    "wide-fr-C-v3.srt",
+    "wide-fr-D-v3.mp4",
+    "wide-fr-D-v3.srt",
+    "square-en-A-v3.mp4",
+    "square-en-A-v3.srt",
+    "square-en-B-v3.mp4",
+    "square-en-B-v3.srt",
+    "square-en-C-v3.mp4",
+    "square-en-C-v3.srt",
+    "square-en-D-v3.mp4",
+    "square-en-D-v3.srt",
+    "square-fr-A-v3.mp4",
+    "square-fr-A-v3.srt",
+    "square-fr-B-v3.mp4",
+    "square-fr-B-v3.srt",
+    "square-fr-C-v3.mp4",
+    "square-fr-C-v3.srt",
+    "square-fr-D-v3.mp4",
+    "square-fr-D-v3.srt",
+    "vertical-en-A-v3.mp4",
+    "vertical-en-A-v3.srt",
+    "vertical-en-B-v3.mp4",
+    "vertical-en-B-v3.srt",
+    "vertical-en-C-v3.mp4",
+    "vertical-en-C-v3.srt",
+    "vertical-en-D-v3.mp4",
+    "vertical-en-D-v3.srt",
+    "vertical-fr-A-v3.mp4",
+    "vertical-fr-A-v3.srt",
+    "vertical-fr-B-v3.mp4",
+    "vertical-fr-B-v3.srt",
+    "vertical-fr-C-v3.mp4",
+    "vertical-fr-C-v3.srt",
+    "vertical-fr-D-v3.mp4",
+    "vertical-fr-D-v3.srt"
+  ]
+}
