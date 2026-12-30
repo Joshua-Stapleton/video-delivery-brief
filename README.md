@@ -6,13 +6,20 @@ Turn a client's video cut list into an expected-deliverables CSV. Compare it to 
 
 Four cuts, three shapes, two languages. All 48 files were present by count, but one video and its captions were the old version. [See what the names missed](examples/video-deliverables-template/#what-slipped-through) or [start with four exports](examples/handoff/README.md). Both tests use synthetic files.
 
-## Check video delivery or subtitle timing in ChatGPT
+## Check a delivery in Claude or ChatGPT
 
-[Connect Video Handoff Review in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b24eaad93288191a12bf378c8cf8e28) to compare two export lists or remap subtitle times after a recut. This is a separate, remote tool. Use fictional filenames and timing numbers only, not client data, footage or dialogue.
+**[Enable in Claude](https://claude.ai/plugins/id/1368eb43-c841-4fbe-a3aa-2e4d49fec192%40anthropic-plugin-directory)** for a text-only check or **[connect in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b24eaad93288191a12bf378c8cf8e28)** for the remote tool. Neither needs Python. Use fictional names only, never client data, footage or dialogue.
 
-> Use Video Handoff Review. I need a.mov, a.en.srt and a.fr.srt. I have a.mov and a.en.srt. The target is 8000 ms, but I haven't measured the export. What's missing and what's unverified?
+```text
+Use Video Handoff Review. Can I deliver these three files?
+Expected: spot-v3.mp4, spot-v3.srt, intro.mov
+Received: spot-v2.mp4, spot-v2.srt, intro.mov
+Both v2 files are earlier versions. Draft a correction note.
+```
 
-The French subtitle file is missing. Duration is unverified, not a match. [Try a wrong-size export or a subtitle recut](examples/handoff/chatgpt.md) with expected answers. For a fully offline check, use the Python example below.
+**Hold delivery.** The count matches, but only `intro.mov` is correct by name. Ask the editor for the v3 video and its v3 subtitle file. Neither tool inspects footage.
+
+If Claude answers without using the skill, select `review-video-handoff` from the skills menu. In ChatGPT, look for a `check_video_delivery` call. [More Claude examples](editions/video-handoff/README.md) · [Check export specs or retime subtitles in ChatGPT](examples/handoff/chatgpt.md)
 
 ## Connect a remote MCP client
 
@@ -53,9 +60,7 @@ Or copy the [video-delivery-brief folder](skills/video-delivery-brief) into your
 
 Example prompt: "We promised launch.mp4, cutdown.mp4 and square.mp4. Launch and cutdown need subtitles. I have launch.mp4, launch.srt, cutdown.mp4 and draft.mp4. Make a CSV and tell me what's missing. Don't open the videos."
 
-**Prefer a short review in chat?** [Video Handoff Review in the Claude Directory](https://claude.ai/plugins/id/1368eb43-c841-4fbe-a3aa-2e4d49fec192%40anthropic-plugin-directory) compares up to 20 agreed names with a pasted inventory and drafts a correction note. Use redacted names. This [text-only edition](editions/video-handoff) does not run the Python checker or handle media.
-
-With the plugin enabled in Claude Code, try `/video-handoff-review:review-video-handoff Expected: ad.mp4, ad.srt. Received: ad.mp4.` The missing file is ad.srt. In chat, [use the two-list examples](editions/video-handoff/README.md). If the names match, [compare four deliveries with identical filenames](examples/handoff/same-names.md) before approving the files.
+With the separate [text-only Claude plugin](editions/video-handoff) enabled in Claude Code, try `/video-handoff-review:review-video-handoff Expected: ad.mp4, ad.srt. Received: ad.mp4.` The missing file is ad.srt. This edition compares up to 20 promised videos per batch. If the names match, [compare four deliveries with identical filenames](examples/handoff/same-names.md) before approving the files.
 
 ## Which check do I need?
 
