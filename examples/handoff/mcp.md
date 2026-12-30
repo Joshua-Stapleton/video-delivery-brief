@@ -41,4 +41,6 @@ Look for an actual tool call, not just the right answer. Video matched by name, 
 - **check_video_delivery** compares up to 40 promised video names with an inventory and optionally compares measurements you supply. It does not open files. [Larger synthetic input](../video-deliverables-template/request.json): 24 promised pairs, one stale pair, two extras.
 - **remap_subtitle_cues** proposes new cue times for original-speed cuts. It holds cues crossing edits for review. It does not write files. [Try the recut example](chatgpt.md#subtitle-timing-after-a-recut).
 
+[Three ready-to-run calls](starter-calls.json) pair with the [missing subtitle, export spec and recut examples](chatgpt.md). Pass one object at a time to your MCP client's `callTool` method. Use `file`, not `name` or `filename`, in both lists. Omit `prior` unless you know the previous names. Omit `captions` for a video that requires none.
+
 If no call appears, check the client has enabled the server, start a new session and name the tool explicitly. Use aliases like `cut-A.mp4` instead of filenames with spaces. A client or workspace policy can restrict remote tools. Do not bypass it.

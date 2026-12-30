@@ -1,0 +1,80 @@
+[
+  {
+    "name": "check_video_delivery",
+    "arguments": {
+      "promised": [
+        {
+          "file": "a.mov",
+          "captions": [
+            "a.en.srt",
+            "a.fr.srt"
+          ],
+          "duration_ms": 8000
+        }
+      ],
+      "inventory": [
+        {
+          "file": "a.mov"
+        },
+        {
+          "file": "a.en.srt"
+        }
+      ]
+    }
+  },
+  {
+    "name": "check_video_delivery",
+    "arguments": {
+      "promised": [
+        {
+          "file": "final.mp4",
+          "width": 1920,
+          "height": 1080,
+          "fps": 25,
+          "audio": true
+        }
+      ],
+      "inventory": [
+        {
+          "file": "final.mp4",
+          "width": 1280,
+          "height": 720,
+          "fps": 25,
+          "audio": false
+        }
+      ]
+    }
+  },
+  {
+    "name": "remap_subtitle_cues",
+    "arguments": {
+      "kept": [
+        {
+          "start_ms": 0,
+          "end_ms": 2000,
+          "at_ms": 0
+        },
+        {
+          "start_ms": 4000,
+          "end_ms": 8000,
+          "at_ms": 2000
+        }
+      ],
+      "target_duration_ms": 6000,
+      "cues": [
+        {
+          "start_ms": 5000,
+          "end_ms": 6000
+        },
+        {
+          "start_ms": 1500,
+          "end_ms": 2500
+        },
+        {
+          "start_ms": 2100,
+          "end_ms": 3000
+        }
+      ]
+    }
+  }
+]
