@@ -15,7 +15,7 @@
     {
       "name": "video-handoff-review",
       "source": "./editions/video-handoff",
-      "description": "Check video exports and captions by filename. Try: \"Use Video Handoff Review. Expected: ad.mp4, ad.srt. Received: ad.mp4.\""
+      "description": "Check video delivery for missing subtitles and mismatched video exports by name. Try: \"Use Video Handoff Review. Need ad.mp4 + ad.srt. Got ad.mp4.\""
     }
   ]
 }

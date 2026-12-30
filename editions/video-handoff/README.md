@@ -10,6 +10,18 @@ With Video Handoff Review enabled, paste this in Claude:
 
 The video name matches, but the subtitle file is missing. Only two lists are needed.
 
+## Run the same check in Claude Code
+
+If you already have Video Handoff Review enabled, skip installation. Otherwise, in Claude Code 2.1.275 or later:
+
+/plugin install video-handoff-review --marketplace Joshua-Stapleton/video-delivery-brief
+
+In a new session, run the skill directly:
+
+/video-handoff-review:review-video-handoff Expected: ad.mp4, ad.srt. Received: ad.mp4.
+
+The missing file is ad.srt. For another delivery, replace both lists with fictional aliases. No upload, terminal access or Python setup is needed by this skill.
+
 ## Check folders
 
 > Use Video Handoff Review. Expected: square/ad.mp4. Received: wide/ad.mp4.
