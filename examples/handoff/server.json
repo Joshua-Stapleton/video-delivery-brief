@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Joshua-Stapleton/video-handoff-review",
   "title": "Video Handoff Review",
-  "description": "Check video delivery lists, compare export specs and remap subtitle timing after a recut.",
-  "version": "1.1.0",
+  "description": "Find missing subtitles, compare video exports with delivery specs and retime cues after a recut.",
+  "version": "1.1.1",
   "websiteUrl": "https://video-handoff-review.joshua-stapleton-ai.workers.dev/",
   "remotes": [
     {
