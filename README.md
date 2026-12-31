@@ -4,7 +4,9 @@ Turn a client's video cut list into an expected-deliverables CSV. Compare it to 
 
 **[Free video deliverables template](examples/video-deliverables-template/)** · [CSV for 24 exports](examples/video-deliverables-template/expected-deliverables.csv) · [Sample report (PDF)](examples/video-deliverables-template/sample-report.pdf)
 
-Four cuts, three shapes, two languages. All 48 files were present by count, but one video and its captions were the old version. [See what the names missed](examples/video-deliverables-template/#what-slipped-through) or [start with four exports](examples/handoff/README.md). Both tests use synthetic files.
+**[Try the 48-file delivery test](https://github.com/Joshua-Stapleton/video-delivery-brief/releases/tag/video-qc-fixture-1)** (free, 19 MB). Four cuts, three shapes, two languages. The file count is right. Can you spot all four problems before handoff? Check the synthetic exports in your own tools, then compare with the answer key and try the corrections. No software install needed.
+
+[See what the names missed](examples/video-deliverables-template/#what-slipped-through) or [start with four exports](examples/handoff/README.md).
 
 ## Check a delivery in Claude or ChatGPT
 

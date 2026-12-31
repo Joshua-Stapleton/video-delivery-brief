@@ -4,7 +4,9 @@
 
 Four cuts, three shapes and two language versions make 24 videos. Each needs its own subtitle file. If the folder contains 48 files, can you send it?
 
-**Not this one.** In our synthetic test, an older video and its captions replaced the requested pair. The file count still matched. Three other problems were invisible from the names.
+**[Try the files before reading the answer](https://github.com/Joshua-Stapleton/video-delivery-brief/releases/tag/video-qc-fixture-1).** Download `video-delivery-qa-test.zip` under Assets (19 MB). Check only the files inside `exports/` against the CSV. The ZIP also includes five replacement files and instructions to build the clean comparison folder.
+
+For an agent that only needs filenames, use [the JSON inventory](example.json) or [ready-to-run MCP arguments](request.json). Neither requires the ZIP. The files are synthetic and the videos are silent by design.
 
 ## Use the template on a real job
 
